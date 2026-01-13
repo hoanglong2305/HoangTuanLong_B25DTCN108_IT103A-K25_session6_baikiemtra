@@ -1,0 +1,42 @@
+body{
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+h1{
+    background-color: #fde68a;
+    color: #78350f;
+    text-align: center;
+}
+.linkweb{
+    color: #78350f;
+    background-color: #fed7aa;
+    text-align: center;
+    font-weight: 500;
+}
+.anh{
+    text-align: center;
+}
+a{
+    color: #78350f;
+}
+h2{
+    color: #78350f;
+}
+.gioithieu{
+    background-color: white;
+}
+.doingubacsi{
+    background-color: white;
+}
+.uytin{
+    background-color: white;
+}
+li:hover{
+    background-color: #78350f;
+    color: yellow;
+}
+.cuoi{
+    background-color: #78350f;
+    color: white;
+    text-align: center;
+}
