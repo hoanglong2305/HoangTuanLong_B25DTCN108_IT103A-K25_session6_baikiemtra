@@ -13,6 +13,10 @@ h1{
     text-align: center;
     font-weight: 500;
 }
+a:hover{
+    background-color: #78350f;
+    color: white;
+}
 .anh{
     text-align: center;
 }
@@ -39,4 +43,5 @@ li:hover{
     background-color: #78350f;
     color: white;
     text-align: center;
+
 }
